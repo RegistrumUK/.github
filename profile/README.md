@@ -94,7 +94,8 @@ That's a real, unedited response. Two things it demonstrates:
 When accounts are a flat or scanned PDF with no structured data behind them, you get
 `available: false` and an explicit `unavailable_reason` — not an empty object you have to
 interpret. That happens more than people expect: **Tesco PLC's own latest accounts return
-`image_pdf`.**
+`image_pdf`.** Add `?scanned=true` and we read the figures from the scan with AI, labelled as such.
+Trial, Accounts, Pro and Enterprise keys can do this.
 
 ### Ownership, resolved rather than returned
 
